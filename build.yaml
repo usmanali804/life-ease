@@ -1,0 +1,10 @@
+targets:
+  $default:
+    builders:
+      build_runner|build_runner:
+        generate_for:
+          - test/**.dart
+          - lib/**.dart
+      mockito|mockBuilder:
+        generate_for:
+          - test/**.dart
